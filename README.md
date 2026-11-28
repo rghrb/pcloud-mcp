@@ -84,7 +84,7 @@ docker compose up --build -d
 
 Dokploy / Traefik talk to the **container** port, not the host. Host port 3000 can stay used by the Dokploy UI.
 
-When you add the domain `pcloud.gharibyan.cloud`:
+When you add your connector hostname, for example `pcloud-mcp.example.com`:
 
 1. Set **Port** to `3847` (must match `PORT`).
 2. Leave HTTPS to your proxy / Cloudflare as you already do.
